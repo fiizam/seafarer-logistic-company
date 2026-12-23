@@ -45,4 +45,4 @@ All commands are run from the root of the project, from a terminal:
 
 Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
 
-<!-- NgobsAI streak auto/2026-12-24 1/4 -->
+<!-- NgobsAI streak auto/2026-12-24 2/4 -->
